@@ -1,0 +1,8 @@
+version = 1
+
+[[annotations]]
+path = ["examples/echo.rub", "examples/bob.rub", "examples/hi2.rub", "examples/hi.rub", "examples/numbers.rub", "examples/test.rub"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2014 John Colagioia <john@colagioia.net>"
+SPDX-License-Identifier = "GPL-3.0-or-later"
+

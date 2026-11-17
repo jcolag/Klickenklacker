@@ -1,3 +1,9 @@
+/*
+ * SPDX-FileCopyrightText: 2014 John Colagioia <john@colagioia.net>
+ *
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
 /* Interpreter for:
  *      RUBE II:  Das Klickenklacker
  * Based on a novel (language) by Christopher A. Pressey.
